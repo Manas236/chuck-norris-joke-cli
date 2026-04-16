@@ -1,0 +1,63 @@
+{
+  "version": 8,
+  "files": {
+    "cli.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "api_client.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "joke_formatter.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "config.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "error_handler.py": {
+      "name": "error_handler.py",
+      "module": "utils",
+      "dependencies": [],
+      "status": "completed",
+      "failures": 1
+    },
+    "argument_parser.py": {
+      "name": "argument_parser.py",
+      "module": "cli",
+      "dependencies": [],
+      "status": "completed",
+      "failures": 1
+    },
+    "joke_generator.py": {
+      "name": "joke_generator.py",
+      "module": "core",
+      "status": "completed",
+      "dependencies": [
+        "requests",
+        "config"
+      ],
+      "failures": 1
+    },
+    "cache_manager.py": {
+      "name": "cache_manager.py",
+      "module": "utils",
+      "status": "skipped",
+      "dependencies": [
+        "config"
+      ],
+      "failures": 2
+    }
+  },
+  "last_updated": "2026-04-16T16:01:30.499989"
+}
